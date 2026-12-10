@@ -1,7 +1,3 @@
-Read 
-Completed with input: {
-  "path": "/Users/karthik/.copilot/chats/acfcf666-7f44-4527-a664-e483c10ca4cf/predictive-care-management-roadmap.md"
-}
 
 ## First design insight
 
